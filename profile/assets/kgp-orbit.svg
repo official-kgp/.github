@@ -26,8 +26,8 @@
   <rect width="1200" height="360" rx="24" fill="url(#dots)"/>
 
   <g transform="translate(82 104)" font-family="Arial, sans-serif">
-    <text x="0" y="0" fill="#16845b" font-size="14" font-weight="700" letter-spacing="4">KAZAMATAI / COMMUNITY ECOSYSTEM</text>
-    <text x="0" y="66" fill="#202c36" font-size="52" font-weight="700">Beyond the Gathering.</text>
+    <text x="0" y="0" fill="#16845b" font-size="14" font-weight="700" letter-spacing="4">Behind Kazama-tai Gethering Place</text>
+    <text x="0" y="66" fill="#202c36" font-size="52" font-weight="700">KGP Dev Group</text>
     <text x="2" y="105" fill="#65736d" font-size="20">あなたの「好き」で、みんなの居場所を。</text>
     <path d="M2 139 H112" stroke="#16845b" stroke-width="4" stroke-linecap="round">
       <animate attributeName="stroke-dasharray" values="0 112;112 0;112 0" dur="5s" repeatCount="indefinite"/>
@@ -63,7 +63,7 @@
       <animate attributeName="opacity" values=".5;0;.5" dur="4.5s" repeatCount="indefinite"/>
     </circle>
     <circle r="34" fill="url(#core)" filter="url(#soft-glow)"/>
-    <text x="0" y="7" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="1">KGP</text>
+    <text x="0" y="7" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="1">https://kgp.suiten.site/Image/kgp-logo.png</text>
   </g>
 
   <g fill="#16845b" opacity=".65">
