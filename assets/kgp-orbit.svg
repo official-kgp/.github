@@ -64,7 +64,7 @@
       <animate attributeName="opacity" values=".5;0;.5" dur="4.5s" repeatCount="indefinite"/>
     </circle>
     <circle r="34" fill="url(#core)" filter="url(#soft-glow)"/>
-    <image href="https://kgp.suiten.site/Image/kgp-logo.png"
+    <image href="https://img.suiten.site/Image/kgp-logo.png"
            x="-30" y="-30" width="60" height="60"
            preserveAspectRatio="xMidYMid slice"
            clip-path="url(#logoClip)"/>
