@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1200" height="360" viewBox="0 0 1200 360"
+     role="img" aria-labelledby="title desc">
+  <title id="title">KGP Dev Group — Beyond the Gathering</title>
+  <desc id="desc">人と人、技術やアイデアがKGPを中心につながるコミュニティ。</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4faf6"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <clipPath id="logo-clip">
+      <circle cx="0" cy="0" r="36"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="360" rx="24" fill="url(#background)"/>
+
+  <g transform="translate(82 104)" font-family="Arial, 'Noto Sans JP', sans-serif">
+    <text x="0" y="0" fill="#16845b" font-size="14" font-weight="700" letter-spacing="3">KAZAMATAI GATHERING PLACE</text>
+    <text x="0" y="66" fill="#202c36" font-size="52" font-weight="700">KGP Dev Group</text>
+    <text x="2" y="105" fill="#52645b" font-size="20">あなたの「好き」で、みんなの居場所を。</text>
+    <path d="M2 139h112" stroke="#16845b" stroke-width="4" stroke-linecap="round"/>
+    <text x="2" y="190" fill="#829189" font-size="12" letter-spacing="2">COMMUNITY · TECHNOLOGY · PROJECTS</text>
+  </g>
+
+  <g transform="translate(925 180)" fill="none" stroke="#16845b" stroke-linecap="round">
+    <ellipse rx="190" ry="112" stroke-opacity=".22" stroke-width="1.5" stroke-dasharray="3 10"/>
+    <ellipse rx="145" ry="78" stroke-opacity=".24" stroke-width="1.5" transform="rotate(-28)"/>
+    <path d="M0 0l-150-56-38 147 217-12 49-127z" stroke-opacity=".32" stroke-width="1.5"/>
+    <path d="M0 0l-150-56m150 56l-38 147m38-147l67 135m-67-135l116-48" stroke-opacity=".25" stroke-width="1.5"/>
+  </g>
+
+  <g fill="#16845b">
+    <circle cx="775" cy="124" r="6"/>
+    <circle cx="737" cy="271" r="6"/>
+    <circle cx="1030" cy="259" r="6"/>
+    <circle cx="1079" cy="132" r="6"/>
+  </g>
+
+  <g transform="translate(925 180)">
+    <circle r="42" fill="#fff" stroke="#16845b" stroke-width="2"/>
+    <image href="./kgp-logo.png" xlink:href="./kgp-logo.png"
+           x="-36" y="-36" width="72" height="72"
+           preserveAspectRatio="xMidYMid slice"
+           clip-path="url(#logo-clip)"/>
+    <circle r="37.5" fill="none" stroke="#fff" stroke-width="3"/>
+  </g>
+
+  <g fill="#e6a44a" opacity=".8">
+    <circle cx="718" cy="55" r="2"/>
+    <circle cx="1120" cy="302" r="2.5"/>
+    <circle cx="790" cy="320" r="1.8"/>
+    <circle cx="1145" cy="90" r="1.8"/>
+  </g>
+</svg>
