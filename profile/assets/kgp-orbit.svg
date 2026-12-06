@@ -17,6 +17,7 @@
       <feGaussianBlur stdDeviation="5" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
+    <clipPath id="logoClip"><circle cx="0" cy="0" r="30"/></clipPath>
     <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#16845b" opacity=".12"/>
     </pattern>
@@ -63,7 +64,11 @@
       <animate attributeName="opacity" values=".5;0;.5" dur="4.5s" repeatCount="indefinite"/>
     </circle>
     <circle r="34" fill="url(#core)" filter="url(#soft-glow)"/>
-    <text x="0" y="7" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="1">https://kgp.suiten.site/Image/kgp-logo.png</text>
+    <image href="https://kgp.suiten.site/Image/kgp-logo.png"
+           x="-30" y="-30" width="60" height="60"
+           preserveAspectRatio="xMidYMid slice"
+           clip-path="url(#logoClip)"/>
+    <circle r="31.5" fill="none" stroke="#ffffff" stroke-width="3"/>
   </g>
 
   <g fill="#16845b" opacity=".65">
