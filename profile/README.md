@@ -83,7 +83,7 @@ KGPのこれからを見据え、コミュニティ・運営体制・サービ�
 
 | Platform | Link |
 | --- | --- |
-| Official Website | [kgp.suiten.site](https://kgp.suiten.site) |
+| Official Website | [official-kgp.com](https://official-kgp.com) |
 | Discord Community | [Join the community](https://discord.gg/DB8YjuRKWK) |
 | X | [@official_kgp](https://x.com/official_kgp) |
 | Official Links | [lit.link/official_kgp](https://lit.link/official_kgp) |
